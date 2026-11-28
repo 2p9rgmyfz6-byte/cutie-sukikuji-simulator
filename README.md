@@ -1,0 +1,2 @@
+# cutie-sukikuji-simulator
+すきくじ
